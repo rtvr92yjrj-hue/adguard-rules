@@ -1,0 +1,17 @@
+*ad-sign*.byteimg.com
+*ad-sign*.douyincdn.com
+*ad-sign*.tiktokcdn.com
+*pangolin*.com
+*pangolin*.net
+*webcast*.amemv.com
+*webcast*.bytegecko.com
+*webcast*.douyinpic.com
+ads*-normal-*.zijieapi.com
+live*.douyin.com
+minigame*-normal-*.zijieapi.com
+mssdk*.zijieapi.com
+p*-ad-sign.byteimg.com
+p*-be-pack-sign.byteimg.com
+sf*-ttcdn-tos.pstatp.com
+v*-reading-ad.qznovelvod.com
+webcast*.douyin.com
