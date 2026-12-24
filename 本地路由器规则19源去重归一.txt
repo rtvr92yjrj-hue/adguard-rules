@@ -709191,3 +709191,11 @@
 @@||qznovelvod.com^$important
 @@||v5-reading-video-a.qznovelvod.com^$important
 @@||v95-hzyy-thr-daily-reading-videocdn.qznovelvod.com^$important
+
+! ===== 手机抓包定位: 红果播放必需域精确放行 (20261224) =====
+@@||gecko.zijieapi.com^$important
+@@||tnc0-aliec2.zijieapi.com^$important
+@@||v3-reading.qznovelvod.com^$important
+@@||v9-reading.qznovelvod.com^$important
+@@||v26-reading.qznovelvod.com^$important
+@@||n98-v-readingvideo.qznovelvod.com^$important
