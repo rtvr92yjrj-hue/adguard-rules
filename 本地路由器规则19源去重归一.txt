@@ -709199,3 +709199,22 @@
 @@||v9-reading.qznovelvod.com^$important
 @@||v26-reading.qznovelvod.com^$important
 @@||n98-v-readingvideo.qznovelvod.com^$important
+
+! ===== # 红果基础服务域精确放行: 修复19源全量误伤 (2026-12-26) =====
+@@||qznovelvod.com^$important
+@@||gecko3-hl.zijieapi.com^$important
+@@||gecko5-hl.zijieapi.com^$important
+@@||bsync3-normal-hl.zijieapi.com^$important
+@@||polaris3-normal-hl.zijieapi.com^$important
+@@||polaris5-normal-hl.zijieapi.com^$important
+@@||i-hl.snssdk.com^$important
+@@||is-hl.snssdk.com^$important
+@@||reading-hl.snssdk.com^$important
+@@||ma.zijieapi.com^$important
+@@||api3-normal-sinfonlinea.fqnovel.com^$important
+@@||api5-normal-lf.fqnovel.com^$important
+@@||lf-normal-gr-sourcecdn.bytegecko.com^$important
+@@||abtest3-misc-hl.zijieapi.com^$important
+@@||timon.zijieapi.com^$important
+@@||feedback-c.zijieapi.com^$important
+@@||content-open.douyin.com^$important
